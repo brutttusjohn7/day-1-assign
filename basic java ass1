@@ -1,0 +1,21 @@
+1. c programming:
+     -> platform dependent
+     -> compile directly into machine code
+     -> support pointers
+   Java:
+     -> platform independent
+     -> uses JVM, follows "Write Once, Run Anywhere"
+     -> compile into bytecode
+     -> Do not support pointers
+
+2. steps:
+     -> press win + R
+     -> Type cmd and press Enter
+     -> In command prompt type (java -version)
+     -> press Enter
+
+3. Yes, it is possible to run a Java program written on Linux in Windows. Because Java is platform independent.
+   The Java compiler generates bytecode, which can run on any operating system using the appropriate JVM.
+
+4. Selenium is commonly used with Java because Java is stable, platform-independent, widely adopted in enterprises, and has strong tool, framework for test automation.
+   Java is faster than Python and Ruby in execution.
